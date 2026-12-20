@@ -1,6 +1,6 @@
 /* Service worker SIMONIKA — aset statis saja (cache-dulu + segarkan di latar).
  * Panggilan API Apps Script TIDAK PERNAH di-cache. VERSI diganti otomatis oleh tools/build.js. */
-var VERSI = '390e3925f6';
+var VERSI = '388a33f5a4';
 var CACHE = 'simonika-' + VERSI;
 self.addEventListener('install', function (e) {
   e.waitUntil(fetch('./aset.json?v=' + VERSI).then(function (r) { return r.json(); }).then(function (a) {
